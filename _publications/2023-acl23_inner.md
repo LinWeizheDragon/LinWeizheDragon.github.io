@@ -1,16 +1,15 @@
 ---
 title: "An Inner Table Retriever for Robust Table Question Answering"
-collection: publications
-permalink: /publication/09/07/2023-acl23_inner
-excerpt: 'Please read the paper for more details'
+collection: "publications"
+permalink: "/publication/09/07/2023-acl23_inner"
+excerpt: "**Weizhe Lin**, Rexhina Blloshmi, Bill Byrne, Adrià de Gispert, Gonzalo Iglesias."
 date: 09/07/2023
-venue: 'Proceedings of the 61th Annual Meeting of the Association for Computational Linguistics (ACL)'
-paperurl: 'https://www.amazon.science/publications/an-inner-table-retriever-for-robust-table-question-answering'
-citation: 'Lin, W., Blloshmi, R., Byrne, B., de Gispert, A., Iglesias, G. (2023). An Inner Table Retriever for Robust Table Question Answering. In Proceedings of the 61th Annual Meeting of the Association for Computational Linguistics (ACL).'
+venue: "ACL"
+paperurl: "https://aclanthology.org/2023.acl-long.551/"
+citation: "Weizhe Lin, Rexhina Blloshmi, Bill Byrne, Adrià de Gispert, Gonzalo Iglesias. (2023). An Inner Table Retriever for Robust Table Question Answering. Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 9909–9926. https://doi.org/10.18653/v1/2023.acl-long.551"
+publication_year: 2023
+publication_status: "published"
+authors: ["Weizhe Lin", "Rexhina Blloshmi", "Bill Byrne", "Adrià de Gispert", "Gonzalo Iglesias"]
 ---
 
-<a href='https://www.amazon.science/publications/an-inner-table-retriever-for-robust-table-question-answering'>Download paper here</a>
-
-Please read the paper for more details
-
-Recommended citation: Lin, W., Blloshmi, R., Byrne, B., de Gispert, A., Iglesias, G. (2023). An Inner Table Retriever for Robust Table Question Answering. In Proceedings of the 61th Annual Meeting of the Association for Computational Linguistics (ACL).
+<a href='https://aclanthology.org/2023.acl-long.551/'>Download paper here</a>

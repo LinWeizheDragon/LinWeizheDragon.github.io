@@ -1,0 +1,10 @@
+{% assign publication = include.publication %}
+{% case publication.publication_status %}
+  {% when 'accepted' %}Accepted at
+  {% when 'preprint' %}Preprint on
+  {% when 'thesis' %}Ph.D. thesis,
+  {% when 'report' %}Technical report,
+  {% when 'presentation' %}Presented at
+  {% else %}Published in
+{% endcase %}
+<i>{{ publication.venue }}</i>, {% if publication.publication_year %}{{ publication.publication_year }}{% else %}{{ publication.date | default: "1900-01-01" | date: "%Y" }}{% endif %}

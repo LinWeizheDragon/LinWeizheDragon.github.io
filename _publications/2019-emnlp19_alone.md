@@ -1,16 +1,15 @@
 ---
-title: "No you're not alone A better way to find people with similar experiences on Reddit"
-collection: publications
-permalink: /publication/04/11/2019-emnlp19_alone
-excerpt: 'Please read the paper for more details'
+title: "No, you’re not alone: A better way to find people with similar experiences on Reddit"
+collection: "publications"
+permalink: "/publication/04/11/2019-emnlp19_alone"
+excerpt: "Zhilin Wang, Elena Rastorgueva, **Weizhe Lin**, Xiaodong Wu."
 date: 04/11/2019
-venue: 'Proceedings of the 2019 EMNLP Workshop W-NUT: The 5th Workshop on Noisy User-generated Text'
-paperurl: 'https://www.aclweb.org/anthology/D19-5540'
-citation: 'Wang, Z., Rastorgueva, E., Lin, W., Wu, X. (2019). No you&apos;re not alone A better way to find people with similar experiences on Reddit. In Proceedings of the 2019 EMNLP Workshop W-NUT: The 5th Workshop on Noisy User-generated Text.'
+venue: "EMNLP Workshop W-NUT"
+paperurl: "https://aclanthology.org/D19-5540/"
+citation: "Zhilin Wang, Elena Rastorgueva, Weizhe Lin, Xiaodong Wu. (2019). No, you’re not alone: A better way to find people with similar experiences on Reddit. Proceedings of the 5th Workshop on Noisy User-generated Text (W-NUT 2019), 307–315. https://doi.org/10.18653/v1/D19-5540"
+publication_year: 2019
+publication_status: "published"
+authors: ["Zhilin Wang", "Elena Rastorgueva", "Weizhe Lin", "Xiaodong Wu"]
 ---
 
-<a href='https://www.aclweb.org/anthology/D19-5540'>Download paper here</a>
-
-Please read the paper for more details
-
-Recommended citation: Wang, Z., Rastorgueva, E., Lin, W., Wu, X. (2019). No you're not alone A better way to find people with similar experiences on Reddit. In Proceedings of the 2019 EMNLP Workshop W-NUT: The 5th Workshop on Noisy User-generated Text.
+<a href='https://aclanthology.org/D19-5540/'>Download paper here</a>

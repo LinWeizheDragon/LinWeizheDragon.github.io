@@ -11,6 +11,7 @@ author_profile: true
 
 {% include base_path %}
 
-{% for post in site.publications reversed %}
+{% assign publications = site.publications | sort: 'publication_year' | reverse %}
+{% for post in publications %}
   {% include archive-single.html %}
 {% endfor %}
